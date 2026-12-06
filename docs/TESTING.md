@@ -691,3 +691,25 @@ and the author's modsettings.lsx, where all three named mods are active and Comp
   condition.
 Release docs (README, Nexus BBCode) got compatibility notes for "Honour Mode-" (the author: "we should note in our
 documentation that our mod is not compatible with the Honour Mode"), Companion Permadeath and 5eSpells.
+
+## 2026-12-06: 1.1.4, Withers says the party is full
+The author: "I ran into a bug with the party picker. After I set the party limit above the number of current party
+members and try to recruit a hireling, Withers still says the party is full and I cannot recruit a hireling. Can you
+look at the SE and Osiris logs and see what is happening."
+Log check (Extender Runtime 2026-12-06 18-02-01.log, Osiris Runtime 2026-12-06 18-04-06.log; verified):
+- The MCM slider was dragged at L2032-2058; the last value applied was 4 (L2058 "party size limit set to 4"), with
+  4 in DB_Players. Party Picker's limit is never below the party, so 4 means the setting was 4 at that moment.
+- DaisyMorph's Mirror then raised the game's limit for its stand-in hireling: L2070 "party limit raised 4 -> 5 for
+  Daisy's Mirror"; Party Picker followed the new member (L2102 "set to 5", the party floor). When the stand-in left,
+  DaisyMorph restored the old value: L2158 "party limit set back 5 -> 4 (a character left the party)".
+- Osiris: every PROC_CheckPartyFull from then on read GetMaxPartySize 4 with 4 in DB_Players and set
+  GEN_MaxPlayerCountReached (L877431-877434, L989198-989201; rule _GLO_Shared_PartyMembers.txt L126-138). The four
+  Withers conversations (CAMP_Jergal, L945142, L992245, L1093491, L1204408) all ran with the limit at 4.
+- A hire did go through later (Hirelings_Hired_Count 0 -> 1 at L1304979) after Lae'zel had left the party.
+- The setting only became 6 at the end of the session (L2274, after the Party Picker swap at L2260), and the
+  Osiris log has no PROC_CheckPartyFull with 6 (no Withers attempt at 6 is in these logs).
+Conclusion: Withers was right for the limit in force (4 of 4). No Party Picker defect shown by these logs. Side
+finding: Party Picker does not re-apply its limit when another mod lowers the game's limit (it re-applies on joins,
+loads, setting changes and its own changes, not on leaves); DaisyMorph's set-back restores the value it read before
+its raise, which would be stale if the Party Picker setting changed in between. OsirisEventInspector is loaded
+(L1069-1073) but wrote no dump to this log.
