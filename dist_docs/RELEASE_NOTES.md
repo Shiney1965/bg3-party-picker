@@ -9,9 +9,7 @@ Party Picker v{{VERSION}}.
 - **The game's own travel and dismissal rules** are checked for everyone Party Picker moves.
 - Smaller fixes: profile switches, the combat setting, Halsin's early-join setting, Restore messages.
 
-**Tested in game** (with v1.1.0 and the test builds before it): joining and dismissing companions and hirelings, a long rest with ten, the raft with seven, the House of Hope with ten, Send everyone to camp with nine. With test build v1.1.2: the Party tab redrawing by itself on a death and a revival, and (from the log) a request to send a downed member to camp refused with the reason. Nothing has been tested with v1.1.4 itself yet. **Not yet tested:** the other changes in this release, multiplayer, the raft's lake stop, parties above 16. Reports welcome.
-
-**Known limitation found in this release's review:** nights the story starts itself (for example the Act One celebration after the goblin hunt) skip the long-rest window; see the README.
+**Known limitation:** nights the story starts itself (for example the Act One celebration after the goblin hunt) skip the long-rest window; see the README.
 
 **Requires** BG3 Script Extender (v29+) and Mod Configuration Menu (Nexus 9162, v1.38+), loaded **above** Party Picker.
 

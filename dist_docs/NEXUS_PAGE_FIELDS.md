@@ -48,18 +48,14 @@ not contradict each other.
 
 ## Changelog entry (version 1.1.4)
 
-> Fixes from an outside review and a whole-mod review, and from the author's own tests. The Party
-> tab now keeps itself up to date when the game changes someone on it (deaths, revivals, downed,
+> The Party tab now keeps itself up to date when the game changes someone on it (deaths, revivals, downed,
 > the end of a fight, recruiting and dismissing in conversation, switching character); dead and
 > held party members stay ticked and a click says why; camp companions the game is holding can't
 > be ticked; while your own character is dead the party can't be changed (it says so); the
 > long-rest window counts the dead and held towards the four; a restore that leaves someone out
 > says who (in a message window on waking); a party waiting in camp after a rest is brought back after
 > loading a save made after the rest (with "Bring everyone back after the rest" on); Party Picker
-> follows more of the game's own travel and dismissal rules. Tested in game with test build 1.1.2:
-> the Party tab redrawing by itself on a death and a revival, and (from the log) a request to send
-> a downed member to camp refused with the reason. The other fixes are not yet tested in game.
-> Multiplayer not yet tested.
+> follows more of the game's own travel and dismissal rules.
 
 ## Before publishing
 

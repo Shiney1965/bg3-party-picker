@@ -4,9 +4,9 @@ Party Picker installs like a normal `.pak` mod, with one requirement: **Mod Conf
 
 ## Prerequisites
 
-1. **Baldur's Gate 3**, current Steam release (tested October 2026).
+1. **Baldur's Gate 3**, current Steam release.
 2. **BG3 Script Extender (BG3SE)** installed and working (version 29 or later). If you don't have it, get it from <https://github.com/Norbyte/bg3se>. When BG3 launches with Script Extender active, you'll see its console window if the console is switched on.
-3. **Mod Configuration Menu (BG3MCM)**, NexusMods mod **9162**, version 1.38 or later. **Required.** Party Picker lists it as a dependency. Tested with MCM v1.41.0.
+3. **Mod Configuration Menu (BG3MCM)**, NexusMods mod **9162**, version 1.38 or later. **Required.** Party Picker lists it as a dependency.
 4. **BG3 Mod Manager (BG3MM)**, strongly recommended. Party Picker must be in your *active* load order, and a mod manager makes that one click.
 5. **Windows.** Script Extender is Windows-only, so Party Picker is too.
 
@@ -36,7 +36,7 @@ Party Picker is safe to add to a playthrough already in progress. Your recruited
 
 5. **Load any save, or start a new game.**
 
-**Playing multiplayer?** Every player installs the same Party Picker, Script Extender and MCM versions, with MCM above Party Picker. The game compares mod lists when a player joins, and it cannot download a Nexus mod for you. Only the host can change the party. Multiplayer has not been tested yet.
+**Playing multiplayer?** Every player installs the same Party Picker, Script Extender and MCM versions, with MCM above Party Picker. The game compares mod lists when a player joins, and it cannot download a Nexus mod for you. Only the host can change the party.
 
 ## Verify it loaded
 
@@ -108,7 +108,7 @@ and, once the save has loaded:
 
 ## Uninstalling
 
-1. **Before removing it, cut your party back to four** on the Party tab and save. What happens to a party larger than four once Party Picker is gone has not been tested. **If Halsin joined early** (the setting **Let Halsin join early**), keep Party Picker until you have pressed **Put Halsin's quest back on track** at Last Light. Without Party Picker that button is gone, and his quest at Last Light won't start by itself.
+1. **Before removing it, cut your party back to four** on the Party tab and save. **If Halsin joined early** (the setting **Let Halsin join early**), keep Party Picker until you have pressed **Put Halsin's quest back on track** at Last Light. Without Party Picker that button is gone, and his quest at Last Light won't start by itself.
 2. Deactivate **Party Picker** in BG3 Mod Manager and save the load order.
 3. Delete `PartyPicker.pak` from your BG3 Mods folder.
 

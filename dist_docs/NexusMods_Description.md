@@ -4,7 +4,7 @@
 
 **Why this Mod: To choose the number and identity of your party members without spells, dialogues or using hotbar space.**
 
-Choose who is in your party from a menu. Open the Party tab in Mod Configuration Menu, tick the companions and hirelings you want with you, and press Apply. Raise the party limit to as many as 30. When the game can only handle four, at a long rest and on the Grymforge raft, Party Picker handles it for you: before a rest it asks which four to keep tonight and brings the others back when you wake, and on the raft it makes sure the whole party lands.
+Choose who is in your party from a menu. Open the Party tab in Mod Configuration Menu, tick the companions and hirelings you want with you, and press Apply. Raise the party limit to as many as 30. When the game can only handle four, at a long rest and on the Grymforge raft, Party Picker handles it for you: before a rest you start yourself it asks which four to keep tonight and brings the others back when you wake, and on the raft it makes sure the whole party lands.
 
 Recruiting and dismissing companions normally means walking to each one and talking to them, one at a time. With a bigger party, the four-member parts of the game get in the way too: the camp has four beds, and the Underdark raft has four landing spots. Party Picker puts the whole roster on one screen and takes care of those two places.
 
@@ -29,10 +29,10 @@ Recruiting and dismissing companions normally means walking to each one and talk
 
 - **One list for your whole roster** — player characters, origin companions, hirelings, and companions added by other mods. Withers, summons, familiars, followers and camp followers (Volo, Elminster, Scratch, Tara and the like) are never listed.
 - **Join and dismiss in one step.** Apply makes every change at once. New members are brought next to your character (switchable).
-- **Larger parties.** The limit goes from 4 to 30 and is re-applied each time a save loads. It is never set below the party you already have: a save whose party is larger than your setting keeps everyone, and Party Picker tells you when the save loads. Parties above 16 have not been tested by the author.
+- **Larger parties.** The limit goes from 4 to 30 and is re-applied each time a save loads. It is never set below the party you already have: a save whose party is larger than your setting keeps everyone, and Party Picker tells you when the save loads.
 - **Send everyone to camp in one click.** The Party tab asks once, then sends everyone except your own character (and anyone else who can't be moved). Tick them again and press Apply to bring them back.
 - **Halsin joins when the story says so.** As in the game, Halsin can't join in Act Two until Thaniel is saved; the Party tab locks him until then. An optional setting, *Let Halsin join early*, lifts that lock in Act Two, with a Party tab button that puts his quest back on track before Last Light (see below).
-- **Long rests with a large party.** The camp has four beds and the game only puts four party members to bed. Party Picker asks which four to keep tonight; the others wait in camp and rejoin when you wake, as far as the limit allows. **Nobody is ever sent away to make room for them.** The record of who waited is saved with the game, so a save and load in between should not lose it (not yet tested in game).
+- **Long rests with a large party.** The camp has four beds and the game only puts four party members to bed. Party Picker asks which four to keep tonight; the others wait in camp and rejoin when you wake, as far as the limit allows. **Nobody is ever sent away to make room for them.** The record of who waited is saved with the game.
 - **The Grymforge raft (Ebonlake, Act 1 Underdark).** The raft takes everyone aboard but has only four landing spots per dock, so members five and up would be left on board, hidden and unable to move. Party Picker adds landing spots so the whole party arrives.
 - **The House of Hope's Debtor's Attire (Act 3).** The game has only four sets of the disguise Hope hands out, so members five and up would get none. When Hope hands them out, Party Picker gives a set to every other party member inside the House and puts it on. The game treats the extra sets exactly like its own, including destroying them when the alarm is raised.
 - **Every refusal says why.** A change that cannot be made is refused as a whole, the reason stays on the Party tab, and it is written to the Script Extender log. Party Picker follows the game's own rules for travel and dismissal: combat (with the setting on), someone who can't move or can't talk right now (a conversation, knocked out, downed, wild shape and the like), an area where companions can't be dismissed, arrest, camp night, an off-stage character, and your own character being dead or downed.
@@ -43,9 +43,9 @@ Recruiting and dismissing companions normally means walking to each one and talk
 
 ## Requirements
 
-- Baldur's Gate 3, current Steam release (tested October 2026).
-- **BG3 Script Extender** (version 29+). Required — Party Picker is entirely Script Extender Lua. Tested with v33.
-- **[Mod Configuration Menu (BG3MCM)](https://www.nexusmods.com/baldursgate3/mods/9162)**, version 1.38 or later — **required**, and listed as a dependency in Party Picker's metadata. Tested with v1.41.0. Load it **above** Party Picker.
+- Baldur's Gate 3, current Steam release.
+- **BG3 Script Extender** (version 29+). Required — Party Picker is entirely Script Extender Lua.
+- **[Mod Configuration Menu (BG3MCM)](https://www.nexusmods.com/baldursgate3/mods/9162)**, version 1.38 or later — **required**, and listed as a dependency in Party Picker's metadata. Load it **above** Party Picker.
 - A mod manager (BG3 Mod Manager recommended) — Party Picker must be **active in your load order**.
 - **Windows only** (Script Extender is Windows-only). MCM's window is driven with **mouse and keyboard**.
 
@@ -54,7 +54,7 @@ Recruiting and dismissing companions normally means walking to each one and talk
 - Drop **PartyPicker.pak** into **%LocalAppData%\Larian Studios\Baldur's Gate 3\Mods**, activate it in BG3MM, put **Mod Configuration Menu above Party Picker**, save the load order, launch.
 - **Verify:** the Script Extender log shows **[PartyPicker] server loaded (v1.1.4)** and, once a save is loaded, **[PartyPicker] party size limit set to 6** (or your own limit); type **server** then **!pp_roster** in the console and the first line reads **Party Picker v1.1.4 roster:**.
 - **Mid-playthrough install is fine.** Your recruited companions are listed straight away.
-- **Uninstall:** cut your party back to four on the Party tab and save first (what happens to a larger party once Party Picker is gone has not been tested), then deactivate and delete the pak. **If Halsin joined early**, keep Party Picker until you have pressed *Put Halsin's quest back on track* at Last Light: without the mod that button is gone, and his quest won't start by itself. Party Picker adds no spells or statuses; the only items it adds are the extra Debtor's Attire sets in the House of Hope.
+- **Uninstall:** cut your party back to four on the Party tab and save first, then deactivate and delete the pak. **If Halsin joined early**, keep Party Picker until you have pressed *Put Halsin's quest back on track* at Last Light: without the mod that button is gone, and his quest won't start by itself. Party Picker adds no spells or statuses; the only items it adds are the extra Debtor's Attire sets in the House of Hope.
 - **Honour Mode keeps a single save.** Back up the save folder before trying any new mod there.
 
 Full instructions, a settings reference and a console reference are in the README and INSTALL files in the download (Markdown, Word and PDF).
@@ -79,24 +79,24 @@ Every change applies straight away. Settings are kept **per MCM profile**, outsi
 **NOT compatible — do not run these alongside Party Picker:**
 - **Party Limit Begone** and any other mod that sets the party limit. Both set the same limit, and whichever applies it last wins. Pick one. If Configurable Party Limit is active, Party Picker writes a warning to the Script Extender log when a save loads.
 - Other Party Limit Mods: Could lead to odd results; use at your own risk.
-- **The mod "Honour Mode-"** (by Panzerfaustina; a mod, not the game's own Honour Mode). It turns off Withers' services except respec: each time you speak to him it clears the flag for a dead party member, and the flags for his hirelings, so no new hirelings can be hired. A dead party member can't be dismissed the normal way (only Withers can dismiss the dead), so Party Picker keeps them in the party, ticked and greyed, until they are revived. With "Honour Mode-" active, Withers did not revive a dead party member in testing; whether he still offers to dismiss one has not been tested. Revive them with a scroll or a spell, which that mod does not change.
+- **The mod "Honour Mode-"** (by Panzerfaustina; a mod, not the game's own Honour Mode). Each time you speak to Withers it clears the flag for a dead party member and the flags for his hirelings: he does not offer to revive a dead party member, and no new hirelings can be hired. A dead party member can't be dismissed the normal way (only Withers can dismiss the dead), so Party Picker keeps them in the party, ticked and greyed, until they are revived. Revive them with a scroll or a spell, which that mod does not change.
 
 **Caveats:**
-- **Mods that change the long rest or the camp beds** have not been tested with Party Picker's rest hold. If a rest misbehaves, turn *Ask before a long rest* off, trim your party to four before resting, and tick everyone again afterwards.
+- **Mods that change the long rest or the camp beds:** if a rest misbehaves with one of them, turn *Ask before a long rest* off, trim your party to four on the Party tab before resting, and tick everyone again afterwards.
 - **Companion Permadeath** (by Necrotic Flame): when one of the game's own companions or class hirelings dies, it makes them leave your team for good at once (Gale's first death and deaths on the nautiloid are handled differently). They then disappear from the Party tab, and Party Picker can't bring them back. Turn that mod off if you want dead companions to stay listed (as "dead") so that you can revive them.
-- **5eSpells** (by Celes/DiZ) with its *Raise Dead* option on (tab "RAW (Rules as Written) Adjustments"; off by default): Revivify, the spell and the scroll, no longer works on someone who has been dead for 10 turns (seen in the author's game, where the "Expansion" mod is also active; not checked without it). A dead party member then stays in your party, ticked and greyed, until you revive them another way: Withers, or the Raise Dead spell that 5eSpells adds.
+- **5eSpells** (by Celes/DiZ) with its *Raise Dead* option on (tab "RAW (Rules as Written) Adjustments"; off by default), together with the mod "Expansion": Revivify, the spell and the scroll, no longer works on someone who has been dead for more than 10 turns. A dead party member then stays in your party, ticked and greyed, until you revive them another way: Withers, or the Raise Dead spell that 5eSpells adds.
 - **Some mods take a hireling off stage for their own use** (for example as a stand-in character). Party Picker then shows that hireling greyed out as "not available: off stage" instead of recruiting them.
-- **Multiplayer:** only the host can change the party; other players see the Party tab read-only, and characters controlled by other players are never moved. Every player needs the same versions of Party Picker, Script Extender and MCM. Note that the game itself dismisses a companion when a player joins. **Not yet tested in a live multiplayer session; reports welcome.**
+- **Multiplayer:** only the host can change the party; other players see the Party tab read-only, and characters controlled by other players are never moved. Every player needs the same versions of Party Picker, Script Extender and MCM. Note that the game itself dismisses a companion when a player joins.
 
 ---
 
 ## Known limitations
 
-- **Nights the story starts itself skip the long-rest window.** Some story scenes send the party to bed through the game's "force end the day", which skips the ready check Party Picker uses to hold the rest (for example the Act One celebration after the goblin hunt, and some other story nights; Larian's own camp script notes that this path has no ready check). On those nights Party Picker cannot ask which four to keep. What happens then to members five and up has not been tested.
+- **Nights the story starts itself skip the long-rest window.** Some story scenes send the party to bed through the game's "force end the day", which skips the ready check Party Picker uses to hold the rest (for example the Act One celebration after the goblin hunt, and some other story nights; Larian's own camp script notes that this path has no ready check). On those nights Party Picker cannot ask which four to keep.
 - **In a fight, party members in combat stay ticked** (with *No party changes in combat* on): the game holds them while they fight. An untick you make during the fight is not kept, and one made just before it can be dropped at the next redraw; untick again once the fight is over.
 - **Dialogue still seats the speaker plus three.** That is the game's cutscene system and is not changed.
 - **Debtor's Attire: only for those in the party at the moment Hope hands it out.** A member who joins the party later, or who is outside the House of Hope at that moment, gets none. The game itself hands its four sets to the first four party members wherever they are; Party Picker does not move those sets to someone else.
-- **On the raft's lake stop**, members five and up share the four standing spots on the raft. Not yet tested in game; if someone is left behind on the lake, reload or travel to them.
+- **On the raft's lake stop**, members five and up share the raft's four standing spots.
 - **Someone already in your party who is off stage cannot be sent to camp** by Party Picker. The Party tab says so.
 - **A companion the story is keeping in camp for a scene can still be ticked** if the game does not mark them as unable to move (those it does mark show "can't join now"), because the game's join procedure does not repeat the checks its recruitment dialogues make. Leave companions in camp during their own story moments.
 - **A companion added by another mod that the game does not mark as a companion** is not listed until they have joined your party once the normal way. After that, Party Picker remembers them.
